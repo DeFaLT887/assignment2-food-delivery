@@ -1,0 +1,4 @@
+Food delivery couriers should confirm the order code before handoff.
+Keep hot items like pizza and burgers in insulated thermal bags.
+Sushi orders must be packed with cold packs and soy sauce packets.
+Contact the customer immediately if the address is incomplete.
