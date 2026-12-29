@@ -1,0 +1,6 @@
+Food Delivery Summary Report
+============================
+Number of records: 8
+Total order value: 52800 KZT
+Smallest order value: 2800 KZT
+Largest order value: 12500 KZT
