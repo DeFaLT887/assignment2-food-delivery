@@ -1,0 +1,8 @@
+Aruzhan;sushi;delivered;8500;SUS-101
+Daniyar;pizza;delivered;4200;PIZ-102
+Madina;burgers;cancelled;3100;BRG-103
+Aruzhan;pizza;delivered;6400;PIZ-104
+Timur;sushi;cancelled;12500;SUS-105
+Daniyar;burgers;cancelled;2800;BRG-106
+Kamila;pizza;delivered;5500;PIZ-107
+Timur;sushi;delivered;9800;SUS-108
