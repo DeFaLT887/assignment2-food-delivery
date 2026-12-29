@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Aruzhan",
+        "category": "sushi",
+        "status": "delivered",
+        "value": 8500,
+        "code": "SUS-101"
+    },
+    {
+        "name": "Daniyar",
+        "category": "pizza",
+        "status": "delivered",
+        "value": 4200,
+        "code": "PIZ-102"
+    },
+    {
+        "name": "Madina",
+        "category": "burgers",
+        "status": "cancelled",
+        "value": 3100,
+        "code": "BRG-103"
+    },
+    {
+        "name": "Aruzhan",
+        "category": "pizza",
+        "status": "delivered",
+        "value": 6400,
+        "code": "PIZ-104"
+    },
+    {
+        "name": "Timur",
+        "category": "sushi",
+        "status": "cancelled",
+        "value": 12500,
+        "code": "SUS-105"
+    },
+    {
+        "name": "Daniyar",
+        "category": "burgers",
+        "status": "cancelled",
+        "value": 2800,
+        "code": "BRG-106"
+    },
+    {
+        "name": "Kamila",
+        "category": "pizza",
+        "status": "delivered",
+        "value": 5500,
+        "code": "PIZ-107"
+    },
+    {
+        "name": "Timur",
+        "category": "sushi",
+        "status": "delivered",
+        "value": 9800,
+        "code": "SUS-108"
+    }
+]
